@@ -14,27 +14,10 @@ To write a program to find the LU Decomposition of a matrix.
 4. 
 
 ## Program:
-(i) To find the L and U matrix
-```
-/*
-Program to find the L and U matrix.
-Developed by: 
-RegisterNumber: 
-*/
-```
-(ii) To find the LU Decomposition of a matrix
-```
-/*
-Program to find the LU Decomposition of a matrix.
-Developed by: 
-RegisterNumber: 
-*/
-
-```<img width="1248" height="797" alt="image" src="https://github.com/user-attachments/assets/57def6cf-fd58-4d68-94d7-203b86f7ab9f" />
-
+<img width="1248" height="797" alt="Screenshot 2026-12-06 164753" src="https://github.com/user-attachments/assets/307e6cdc-bc2e-40fd-b5e2-c4df5d928aca" />
 
 ## Output:
-![lu decomposition]()
+
 <img width="1191" height="445" alt="image" src="https://github.com/user-attachments/assets/c0e9972d-de06-48a0-bcab-c27232a5bc51" />
 
 
